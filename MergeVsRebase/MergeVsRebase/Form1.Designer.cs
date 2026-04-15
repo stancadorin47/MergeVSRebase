@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             btnMaster = new Button();
+            btnFeatureE = new Button();
             SuspendLayout();
             // 
             // btnMaster
@@ -41,11 +42,22 @@
             btnMaster.UseVisualStyleBackColor = true;
             btnMaster.Click += button1_Click;
             // 
+            // btnFeatureE
+            // 
+            btnFeatureE.Location = new Point(281, 122);
+            btnFeatureE.Name = "btnFeatureE";
+            btnFeatureE.Size = new Size(162, 72);
+            btnFeatureE.TabIndex = 1;
+            btnFeatureE.Text = "Feature E";
+            btnFeatureE.UseVisualStyleBackColor = true;
+            btnFeatureE.Click += btnFeatureE_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnFeatureE);
             Controls.Add(btnMaster);
             Name = "Form1";
             Text = "Form1";
@@ -55,5 +67,6 @@
         #endregion
 
         private Button btnMaster;
+        private Button btnFeatureE;
     }
 }
