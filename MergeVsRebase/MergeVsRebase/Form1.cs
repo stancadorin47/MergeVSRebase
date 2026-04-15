@@ -9,7 +9,7 @@ namespace MergeVsRebase
 
         private void button1_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Button 1 was pressed");
+            MessageBox.Show("Button Master was pressed");
         }
 
         private void button2_Click(object sender, EventArgs e)
