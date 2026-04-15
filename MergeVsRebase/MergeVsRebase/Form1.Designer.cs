@@ -70,7 +70,6 @@
             ClientSize = new Size(800, 450);
             Controls.Add(btnFeatureA2);
             Controls.Add(btnFeatureA1);
-            Controls.Add(button1);
             Controls.Add(btnMaster);
             Name = "Form1";
             Text = "Form1";
