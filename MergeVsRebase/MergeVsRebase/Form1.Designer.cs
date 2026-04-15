@@ -30,6 +30,7 @@
         {
             btnMaster = new Button();
             btnFeatureA1 = new Button();
+            btnFeatureA2 = new Button();
             SuspendLayout();
             // 
             // btnMaster
@@ -52,11 +53,22 @@
             btnFeatureA1.UseVisualStyleBackColor = true;
             btnFeatureA1.Click += button2_Click;
             // 
+            // btnFeatureA2
+            // 
+            btnFeatureA2.Location = new Point(281, 186);
+            btnFeatureA2.Name = "btnFeatureA2";
+            btnFeatureA2.Size = new Size(162, 72);
+            btnFeatureA2.TabIndex = 2;
+            btnFeatureA2.Text = "Feature A2";
+            btnFeatureA2.UseVisualStyleBackColor = true;
+            btnFeatureA2.Click += btnFeatureA2_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnFeatureA2);
             Controls.Add(btnFeatureA1);
             Controls.Add(button1);
             Controls.Add(btnMaster);
@@ -69,5 +81,6 @@
 
         private Button btnMaster;
         private Button btnFeatureA1;
+        private Button btnFeatureA2;
     }
 }

@@ -16,5 +16,10 @@ namespace MergeVsRebase
         {
             MessageBox.Show("Button Feature A1 was pressed");
         }
+
+        private void btnFeatureA2_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Button Feature A2 was pressed");
+        }
     }
 }
